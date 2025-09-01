@@ -1,6 +1,6 @@
 streamlit==1.37.1
 TTS==0.21.3
-PyMuPDF==1.24.10
+pymupdf==1.24.10
 pytesseract==0.3.13
 Pillow==10.4.0
 pydub==0.25.1
@@ -10,3 +10,4 @@ tqdm==4.66.4
 soundfile==0.12.1
 torch==2.2.2
 torchaudio==2.2.2
+rich==13.7.1
